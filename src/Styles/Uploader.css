@@ -1,0 +1,31 @@
+.upload-box{
+margin-top:20px;
+padding:20px;
+border:2px dashed #4facfe;
+border-radius:10px;
+text-align:center;
+background:#f9fbff;
+}
+
+.upload-box input{
+margin-top:10px;
+}
+
+.image-wrapper {
+  position: relative; 
+  width: 100px;
+  height: 100px;
+}
+
+.remove-btn {
+  position: absolute; 
+  top: 0;
+  right: 0;
+  background-color:black;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
